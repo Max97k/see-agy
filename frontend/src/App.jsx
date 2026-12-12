@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import React, { useEffect, useState, useRef } from 'react';
 import { io } from 'socket.io-client';
 import { Layers, Activity, Wifi, WifiOff, Terminal, Eye, Edit3 } from 'lucide-react';

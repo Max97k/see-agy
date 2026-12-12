@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import React from 'react';
 import { Cpu, Activity, Zap, CheckCircle2, PauseCircle, Sparkles } from 'lucide-react';
 

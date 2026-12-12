@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 import React, { useRef, useEffect, useState, useMemo, useLayoutEffect } from 'react';
 import * as d3 from 'd3';
 import { FileCode, Folder, Clock, HardDrive } from 'lucide-react';

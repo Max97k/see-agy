@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [

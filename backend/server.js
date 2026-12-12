@@ -1,3 +1,6 @@
+// Copyright 2026 Max97k
+// SPDX-License-Identifier: MIT
+
 const fs = require('fs');
 const path = require('path');
 const os = require('os');

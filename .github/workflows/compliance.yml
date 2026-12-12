@@ -1,0 +1,28 @@
+name: Compliance & SBOM
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Verify SPDX headers & MIT metadata
+        run: |
+          python3 -c "import json, pathlib; assert all(json.loads((pathlib.Path(s)/'package.json').read_text()).get('license')=='MIT' for s in ('backend','frontend')); srcs=[f for s in ('backend','frontend') for f in pathlib.Path(s).rglob('*') if f.is_file() and f.suffix in ('.js','.jsx','.ts','.tsx','.mjs') and 'node_modules' not in f.parts]; bad=[str(f) for f in srcs if 'SPDX-License-Identifier: MIT' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
+      - name: Generate CycloneDX SBOMs
+        run: |
+          (cd backend && npm ci --ignore-scripts && npx --yes @cyclonedx/cyclonedx-npm --spec-version 1.6 --output-file ../backend-sbom.cdx.json)
+          (cd frontend && npm ci --ignore-scripts && npx --yes @cyclonedx/cyclonedx-npm --spec-version 1.6 --output-file ../frontend-sbom.cdx.json)
+      - name: Upload SBOM artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: see-agy-sboms
+          path: '*-sbom.cdx.json'
