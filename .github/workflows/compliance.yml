@@ -22,7 +22,7 @@ jobs:
           (cd backend && npm ci --ignore-scripts && npx --yes @cyclonedx/cyclonedx-npm --spec-version 1.6 --output-file ../backend-sbom.cdx.json)
           (cd frontend && npm ci --ignore-scripts && npx --yes @cyclonedx/cyclonedx-npm --spec-version 1.6 --output-file ../frontend-sbom.cdx.json)
       - name: Upload SBOM artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: see-agy-sboms
           path: '*-sbom.cdx.json'
