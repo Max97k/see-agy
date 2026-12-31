@@ -7,7 +7,7 @@
 [![Vite](https://img.shields.io/badge/Vite-5.2%2B-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![D3.js](https://img.shields.io/badge/D3.js-v7-F9A03C?logo=d3.js&logoColor=white)](https://d3js.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![License: MIT](https://img.shields.io/badge/授權條款-MIT-yellow.svg)](LICENSE)
+[![授權條款：All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![E2E Tests](https://img.shields.io/badge/端到端測試-11%2F11%20全數通過-10B981?logo=checkmarx&logoColor=white)](tests/e2e.test.js)
 
 > **see-agy** 是一款專為 **Google Antigravity (AGY)** AI 代理程式設計的零侵入式、即時 2D 矩形樹狀圖 (Treemap) 視覺化儀表板。無需修改任何 AI 代理核心程式碼，即可零延遲監控工作區檔案讀寫異動、工具呼叫歷程與代理人執行狀態。
@@ -258,7 +258,7 @@ node scripts/mock_generator.js -t WRITE -p frontend/src/App.jsx --burst 25 --del
 ## 商標宣告與授權條款
 
 ### 軟體原始碼授權
-本專案採用 **[MIT License](LICENSE)** 開源授權條款。
+Copyright (c) 2026 Max97k. 保留所有權利 (**[All Rights Reserved](LICENSE)**)。
 
 ### 商標與版權宣告
 - **Google®**、**Antigravity™** 與 **Gemini™** 均為 Google LLC 之商標或註冊商標。

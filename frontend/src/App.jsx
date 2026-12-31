@@ -1,5 +1,5 @@
 // Copyright 2026 Max97k
-// SPDX-License-Identifier: MIT
+// All rights reserved.
 
 import React, { useEffect, useState, useRef } from 'react';
 import { io } from 'socket.io-client';

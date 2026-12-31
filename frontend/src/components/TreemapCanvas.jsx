@@ -1,5 +1,5 @@
 // Copyright 2026 Max97k
-// SPDX-License-Identifier: MIT
+// All rights reserved.
 
 import React, { useRef, useEffect, useState, useMemo, useLayoutEffect } from 'react';
 import * as d3 from 'd3';

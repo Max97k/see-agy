@@ -7,7 +7,7 @@ English | [繁體中文](README_zh.md)
 [![Vite](https://img.shields.io/badge/Vite-5.2%2B-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![D3.js](https://img.shields.io/badge/D3.js-v7-F9A03C?logo=d3.js&logoColor=white)](https://d3js.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![E2E Tests](https://img.shields.io/badge/E2E_Tests-11%2F11_Passed-10B981?logo=checkmarx&logoColor=white)](tests/e2e.test.js)
 
 > **see-agy** is a zero-invasive, real-time 2D Treemap visualizer dashboard for monitoring **Google Antigravity (AGY)** AI agent sessions. It live-streams file system mutations, read operations, tool calls, and agent thinking/mascot states with zero modifications to the core agent runtime.
@@ -258,7 +258,7 @@ node scripts/mock_generator.js -t WRITE -p frontend/src/App.jsx --burst 25 --del
 ## Trademarks & License Notices
 
 ### Source Code License
-This project is open-source software licensed under the **[MIT License](LICENSE)**.
+Copyright (c) 2026 Max97k. **[All Rights Reserved](LICENSE)**.
 
 ### Trademark Attributions
 - **Google®**, **Antigravity™**, and **Gemini™** are trademarks or registered trademarks of Google LLC.
